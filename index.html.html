@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja A.S. Feitosa</title>
+
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, rgba(0,39,77,0.9), rgba(0,66,133,0.9)),
+                  url("https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1350&q=80") no-repeat center center/cover;
+      color: white;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 20px;
+      box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.3);
+      text-align: center;
+      padding: 40px 30px;
+      width: 90%;
+      max-width: 500px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .logo {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #d40000;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .desc {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 12px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+
+    .btn-instagram {
+      background: linear-gradient(45deg, #f58529, #d6249f, #285AEB);
+      color: white;
+    }
+
+    .btn-instagram:hover {
+      transform: scale(1.05);
+      box-shadow: 0px 6px 15px rgba(40, 90, 235, 0.5);
+    }
+
+    .btn-catalogo {
+      background: linear-gradient(45deg, #d40000, #ff3333);
+      color: white;
+    }
+
+    .btn-catalogo:hover {
+      transform: scale(1.05);
+      box-shadow: 0px 6px 15px rgba(212, 0, 0, 0.5);
+    }
+
+    footer {
+      margin-top: 25px;
+      font-size: 0.9rem;
+      color: #333;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">Loja A.S. Feitosa</div>
+    <p class="desc">Conecte-se conosco e confira nosso catálogo em breve!</p>
+    
+    <a href="https://www.instagram.com/loja.asfeitosa/" target="_blank" class="btn btn-instagram">
+      <i class="fab fa-instagram"></i> Seguir no Instagram
+    </a>
+
+    <a href="#" class="btn btn-catalogo">
+      <i class="fas fa-book-open"></i> Ver Catálogo (em breve)
+    </a>
+
+    <footer>
+      © 2025 Loja A.S. Feitosa - Todos os direitos reservados
+    </footer>
+  </div>
+</body>
+</html>
